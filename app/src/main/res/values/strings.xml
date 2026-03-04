@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TrucoScoreBoard</string>
+    <string name="truco_score_board">Truco Score Board</string>
+    <string name="plus_1">+1</string>
+    <string name="plus_3">+3</string>
+    <string name="points">0</string>
+    <string name="team_b">Eles</string>
+    <string name="team_a">Nós</string>
+    <string name="reset">Reset</string>
+</resources>
